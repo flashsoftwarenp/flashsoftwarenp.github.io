@@ -1,3 +1,5 @@
+ownerdomain=flashsoftwarenp.github.io
+
 google.com, pub-4680593735527048, DIRECT, f08c47fec0942fa0
 google.com, pub-9249015566301276, DIRECT, f08c47fec0942fa0
 google.com, pub-3364916025436056, DIRECT, f08c47fec0942fa0
@@ -12,3 +14,5 @@ google.com, pub-5080100379174067, DIRECT, f08c47fec0942fa0
 
 # yang
 google.com, pub-6346788335359022, DIRECT, f08c47fec0942fa0
+
+ironsrc.com, 683459, DIRECT, 79929e88b2ba73bc
