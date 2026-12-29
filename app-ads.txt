@@ -15,4 +15,7 @@ google.com, pub-5080100379174067, DIRECT, f08c47fec0942fa0
 # yang
 google.com, pub-6346788335359022, DIRECT, f08c47fec0942fa0
 
+# koshis
+google.com, pub-1862811266195897, DIRECT, f08c47fec0942fa0 
+
 ironsrc.com, 683459, DIRECT, 79929e88b2ba73bc
